@@ -112,6 +112,7 @@ import {
   prasnthinew,
   kvswamy,
   K_Ramaneswari,
+  img_T_Hymavathi,
   vc,
   descPharmacy,
   // CMS PDFs
@@ -361,8 +362,8 @@ const subDepartsWithFullData = [
     faculty: [
       // 1
       {
-        name: "Prof. N Udaya Bhaskar",
-        designation: "Professor",
+        name: "Prof. N. Udaya Bhaskar",
+        designation: "Professor & Principal, University College of Arts and Commerce (UCAC)",
         email: "nub.cms@aknu.edu.in",
         phone: "+91 9391773029",
         img: hodUdhay,
@@ -1679,41 +1680,25 @@ const adminitrativeRoles = [
     // ],
   },
   {
-    name: "Prof. D Jyothirmai",
-    designation: "Principal, College of Arts & Commerce",
+    name: "Prof. N. Udaya Bhaskar",
+    designation: "Principal, University College of Arts and Commerce (UCAC)",
     officePhone: "0883-2566017",
     phone: "7093008471",
     email: "principal.ucac@aknu.edu.in",
     profileLink: "#",
-    img: jyothirmai,
+    img: uday9,
     qualifications: [
-      {
-        label: "B.A.",
-        value: "Qualified",
-      },
-      {
-        label: "M.A",
-        value: "Qualified",
-      },
-      {
-        label: "B.L.I.Sc",
-        value: "Qualified",
-      },
-      {
-        label: "Ph.D",
-        value: "Qualified",
-      },
+      { label: "Ph.D.", value: "Qualified" },
+      { label: "M.Phil.", value: "Qualified" },
+      { label: "M.B.A.", value: "Qualified" },
     ],
-    experience: "25 years of teaching experience at U.G and P.G levels.",
+    experience: "26 years of experience including 3 years of industrial experience",
     publications:
-      "Journals published: National - 3, International - 12. Conferences presented: National - 9, International - 10, Research / Consultancy Projects: 1, PhDs Guided: 1 submitted. Books Authored: 06- Book Chapters, 02- UG Textbooks, Awards: 3. 1. Duvvuri Subbamma Memorial Service Award, Duvvuri Subbamma Seva Samithi, Rjy, 2023 2. Gold Medal for M.A. English Language and Literature from Andhra University, 1994 3. Grandhalaya Pithamaha Padmasri Iyyanki Venkata Ramanayya Gold Medal, 1999 4. Yendluri Seshamma Gold Medal, 1999 1. workshops/Conferences/Seminars: Organized - 8, Attended - 21",
+      "Completed 3 ICSSR Research Projects and published 65 research articles.",
     brief: [
-      "I Dakkaumalla. Jyothirmai, have been working as Assistant Professor in the Department of English in Adikavi Nannaya University, Rajamahendravaram since October, 2008.",
-      "I did Ph.D. on the fiction of Sefi Atta a contemporary African/Nigerian Third Generation Woman Diaspora writer.",
-      "Published one Research Paper on the Short Stories of Sefi Atta in the International Journal of African Literature Association (JALA) in 2016. Besides this, I published: 15 research papers in various national and international journals and 6 book chapters.",
-      "I have published 2 textbooks for U.G program. My areas of teaching are: Poetry, Fiction, Contemporary literary theory, Women's Writing and Post colonial literature.",
-      "As I am also interested in reading literature of my mother tongue i.e. Telugu, I published some articles in the regional magazines and presented three research papers on Telugu Literature in three National seminars.",
-      "From 2018, I have been providing research guidance to the research scholars in various broad fields of English Literature. In addition to the academic work, I have contributing to the administrative works of the University in various sections.",
+      "Prof. N. Udaya Bhaskar is a Professor of Commerce and Management Studies at Adikavi Nannaya University, Rajamahendravaram, Andhra Pradesh. He is an experienced academician and academic administrator with a strong commitment to excellence in higher education, research, institutional development and student welfare.",
+      "He has been actively involved in teaching, research, curriculum development and academic administration. His academic contributions include participation in university-level academic governance, curriculum design, quality enhancement initiatives and promotion of research-oriented learning. He has also served as Head of the Department for the Department of Commerce and Management Studies, Chief Warden at Adikavi Nannaya University, and currently serves as the Dean of Student Affairs and Chairman, BoS for DCMS.",
+      "He has 26 years of experience including 3 years of industrial experience. He is a British Council certified Master Trainer in Communication Skills. He completed 3 ICSSR Research Projects and published 65 research articles. He advocates the integration of industry-oriented knowledge, professional skills and emerging technologies into university education.",
     ],
   },
   {
@@ -1849,23 +1834,15 @@ const adminitrativeRoles = [
     brief: ["Working in AKNU Since Nov 2008"],
   },
   {
-    name: "Prof. K Ramaneswari",
-    designation: "Dean, Academic Affairs",
+    name: "Prof. B. Jagan Mohan Reddy",
+    designation: "Dean of Academic Affairs",
     officePhone: "",
-    phone: "8074 112 754",
+    phone: "",
     email: "dean.aa@aknu.edu.in",
     profileLink: "#",
-    img: K_Ramaneswari,
-    qualifications: [
-      { label: "Ph.D.", value: "Qualified" },
-      { label: "M.Sc.", value: "Qualified" },
-      { label: "B.Sc.", value: "Qualified" },
-    ],
-    experience: "Teaching Experience: 24+ years. Research Experience: 21+ years.",
-    publications:
-      "Published over 58 research works in peer-reviewed journals, books, and conference proceedings.",
+    img: jaganmohanreddy15,
     brief: [
-      "Professor in Zoology and Dean, Academic Affairs, Adikavi Nannaya University.",
+      "Professor & Head, Department of Chemistry, UCST, and Dean of Academic Affairs, Adikavi Nannaya University.",
     ],
   },
   {
@@ -1984,8 +1961,8 @@ const adminitrativeRoles = [
     ],
   },
   {
-    name: "Dr. V Persis",
-    designation: "Director of IQAC",
+    name: "Dr. V. Persis",
+    designation: 'Director, IQAC & Nodal Officer – "One IIT – One University – One Technology"',
     officePhone: "",
     phone: "9866492711",
     email: "directoriqac@aknu.edu.in",
@@ -1997,13 +1974,14 @@ const adminitrativeRoles = [
       { label: "B.Sc.", value: "Qualified" },
     ],
     experience:
-      "She has over two decades of teaching experience, served as Principal of University College of Engineering and is currently holding the position of Director, IQAC",
+      'She has over two decades of teaching experience, served as Principal of University College of Engineering and is currently holding the position of Director, IQAC and Nodal Officer for the "One IIT – One University – One Technology" linkages framework',
     publications:
       "Journals published: National: 3, International - 13. Conferences presented: National - 3, International: 7, PhdsGuided: 1, Books Authored: 1, Awards: 2: 1. Associate Fellow, AP Akademi of Sciences, 2016 2. Best Faculty in the category of Contemporary Subjects, CSI Mumbai, 2019, Collaborations with National/International Institutions: 2, Patents (Awarded/Published): 7, Workshops/Conferences/Seminars: Organized: 10, Attended: 25",
     brief: [
       "Dr. V. Persis is an Associate Professor in the Department of Computer Science and Engineering at the University College of Engineering, Adikavi Nannaya University, Andhra Pradesh With a PhD in Computer Science and Engineering from Acharya Nagarjuna University and an MTech in Data Science from BITS Pilani (Work Integrated Learning Programme).",
       "Her research interests include Requirements Engineering, Data Science and Quantum Technology.",
       "She has over two decades of teaching experience, served as Principal of University College of Engineering and is currently holding the position of Director, IQAC. Her research publication can be found indexed in dblp, scopus, research gate and six research scholars are currently working under her guidamce.",
+      'She also serves as Nodal Officer for the "One IIT – One University – One Technology" linkages framework, coordinating data validation, consultations, linkage finalization and implementation.',
       "Dr. Persis has organized numerous workshops, seminars and also delivers technical talks in the events. Dr. V Persis has contributed extensively to teaching, research, administration, and technical education development.",
     ],
   },
@@ -2031,27 +2009,45 @@ const adminitrativeRoles = [
     ],
   },
   {
-    name: "Prof. K Ramaneswari",
-    designation: "Chief Warden, University Women's Hostel",
+    name: "Dr. B. Kezia Rani",
+    designation: "Chief Warden, Women's Hostel",
     officePhone: "",
     phone: "7093008481",
     email: "hrw@aknu.edu.in",
     profileLink: "#",
-    img: K_Ramaneswari,
+    img: keziarani,
     qualifications: [
       { label: "Ph.D.", value: "Qualified" },
-      { label: "M.Phil.", value: "Qualified" },
-      { label: "M.B.A.", value: "Qualified" },
+      { label: "MCA.", value: "Qualified" },
+      { label: "B.Tech.", value: "Qualified" },
     ],
-    // experience: "3 years of Industrial and 23 years of Academic Experience",
-    // publications:
-    //   "48 papers/articles in national and international journals and conference proceedings. Organized 5 National Workshops, 6 National Seminars, 1 International Seminar. Completed 3 research projects. Currently working on an ICSSR sponsored project.",
-    // brief: [
-    //   "Senior Faculty Member, Head and Chairman, Board of Studies for the Department of Management Studies, Adikavi Nannaya University, Rajahmundry, India.",
-    //   "Visited USA and Malaysia to present research findings. Research interests: service quality, customer satisfaction, customer loyalty, and retailing.",
-    //   "BRITISHCOUNCIL certified Master Trainer in Communication Skills. Served as executive trainee for GATILTD at Hyderabad.",
-    //   "Email: nudaybhaskar@gmail.com, nub.cms@aknu.edu.in | Ph NO: 9490450510, 9182301625.",
-    // ],
+    experience:
+      "Extensive academic, research, and administrative experience in Computer Science and Engineering",
+    publications:
+      "Journals published: National: 5, International - 31. Conferences presented: National - 3, International: 12, PhDs Guided: Awarded 1, Submitted 1, Guided 4 under process, Books Authored: 2, Awards: 3: Mother Teresa Award, Bharat Nari Award, Best Faculty Award.",
+    brief: [
+      "Dr. B. Kezia Rani, Department of Computer Science & Engineering, University College of Engineering, serves as Chief Warden, Women's Hostel, Adikavi Nannaya University.",
+    ],
+  },
+  {
+    name: "Dr. T. Hymavathi",
+    designation: "Coordinator, PM-USHA",
+    officePhone: "",
+    phone: "",
+    email: "drhymavathi.math@aknu.edu.in",
+    profileLink: "#",
+    img: img_T_Hymavathi,
+    qualifications: [
+      { label: "Ph.D.", value: "Qualified" },
+      { label: "M.Sc.", value: "Qualified" },
+      { label: "B.Sc.", value: "Qualified" },
+    ],
+    experience: "27 years of teaching experience in Mathematics.",
+    publications:
+      "67 national and international publications, 01 patent, 02 authored books, and 02 book chapters.",
+    brief: [
+      "Dr. T. Hymavathi, Department of Mathematics, University College of Science & Technology, serves as Coordinator, PM-USHA, Adikavi Nannaya University.",
+    ],
   },
   {
     name: "Prof. B Jagan Mohan Reddy",

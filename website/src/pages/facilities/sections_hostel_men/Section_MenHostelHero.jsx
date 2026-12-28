@@ -6,7 +6,7 @@ export default function Section_MenHostelHero() {
       {/* Full-width hero image with gradient overlay */}
       <div className="w-full h-48 sm:h-64 md:h-80 lg:h-[60vh] overflow-hidden relative">
         <img
-          src="https://old.aknu.edu.in/images/Mens%20hostel-1.jpg"
+          src="/images/hostel/mens-hostel-hero.jpg"
           className="block w-full h-full object-cover"
           style={{ objectPosition: 'center 75%' }}
           alt="Mens Hostel"

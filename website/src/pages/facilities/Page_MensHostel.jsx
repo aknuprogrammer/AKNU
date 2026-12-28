@@ -20,7 +20,7 @@ export default function Page_MensHostel() {
       </div>
       <Section_MenHostelHero
         title={"Mens Hostel"}
-        imgLink="https://aknu.edu.in/images/Mens%20hostel-1.jpg"
+        imgLink="/images/hostel/mens-hostel-hero.jpg"
         description="The residential heart of campus life, fostering camaraderie and character"
       />
       <div className="px-4 sm:px-16 py-8">
@@ -73,22 +73,22 @@ export function Section_LibraryGallary() {
     {
       title: "Common Room",
       text: "A comfortable space to unwind, interact, and build camaraderie.",
-      link: "https://media.istockphoto.com/id/182498079/photo/youth-hostel-dorm-room.jpg?s=1024x1024&w=is&k=20&c=gd5XwYE8KZ5mqBVrX8IoGWsKCwdx53BcgYTB9tp5rnw=",
+      link: "/images/hostel/mens-common-room.jpg",
     },
     {
       title: "Dining Hall",
       text: "Spacious and hygienic dining area offering nutritious meals daily.",
-      link: "https://media.gettyimages.com/id/929432194/photo/the-barn-sutton-bonington-campus-nottingham-united-kingdom-architect-make-ltd-2015.jpg?s=1024x1024&w=gi&k=20&c=W7GW71jnBV24VEBxfqU-hv2G5tfVdC72CDfzJ3XtK8I=",
+      link: "/images/hostel/mens-dining-hall.jpg",
     },
     {
       title: "Study Area",
       text: "A quiet and well-equipped zone dedicated to focused academic work.",
-      link: "https://chennai.vit.ac.in/wp-content/uploads/2020/01/hostel-banner-1536x695.jpg",
+      link: "/images/hostel/mens-study-area.jpg",
     },
     {
       title: "Recreational Space",
       text: "Facilities for indoor games and leisure activities to recharge and relax.",
-      link: "https://www.stanzaliving.com/_next/image?url=https%3A%2F%2Fasset-cdn.stanzaliving.com%2Fstanza-living%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fe_improve%2Fe_sharpen%3A10%2Fe_saturation%3A10%2Ff_auto%2Cq_auto%2Fv1662989502%2FWebsite%2FCMS-Uploads%2Fnq3qxi2skq3tyuxcwh4x.jpg&w=1920&q=75",
+      link: "/images/hostel/mens-recreation.jpg",
     },
   ];
 
@@ -109,19 +109,19 @@ export function Section_LibraryGallary() {
           </p>
         </div>
 
-        {/* Dynamic Masonry Grid */}
-        <div className="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+        {/* Gallery Grid (3 items per row on laptop/desktop) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {mensHostelGallaryImageLinks.map((item, index) => (
             <div
               key={index}
-              className="break-inside-avoid relative group cursor-pointer transform hover:scale-[1.02] transition-all duration-500"
+              className="relative group cursor-pointer transform hover:scale-[1.02] transition-all duration-500"
             >
               {/* Image Container */}
               <div className="relative overflow-hidden rounded-2xl shadow-xl">
                 <img
                   src={item.link}
                   alt={item.title}
-                  className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110"
                   loading="lazy"
                 />
 

@@ -69,22 +69,22 @@ export function Section_LibraryGallary() {
     {
       title: "Lounge Area",
       text: "A cozy and inviting space to connect and relax with friends.",
-      link: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=1469&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      link: "/images/hostel/womens-lounge.jpg",
     },
     {
       title: "Hygienic Kitchen",
       text: "Modern facilities ensuring healthy and hygienic meal preparations.",
-      link: "https://images.unsplash.com/photo-1593136573819-c3b57b8caf29?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      link: "/images/hostel/womens-kitchen.jpg",
     },
     {
       title: "Reading Room",
       text: "A serene environment designed to enhance focus and learning.",
-      link: "https://media.gettyimages.com/id/509114480/photo/beautiful-young-woman-working-at-home.jpg?s=1024x1024&w=gi&k=20&c=a0JXjDNcMQuvOfYQeP6CeOVKzPf2z-0G-iNbr4U3i3s=",
+      link: "/images/hostel/womens-reading-room.jpg",
     },
     {
       title: "Relaxation Space",
       text: "A tranquil spot for meditation and mental well-being.",
-      link: "https://media.istockphoto.com/id/1421420537/photo/peace-relax-and-happy-mindset-of-a-woman-from-indonesia-taking-a-mind-and-meditation-home.jpg?s=1024x1024&w=is&k=20&c=RkED6EynXPa-gRYwo906T5J__Bx6NkH-F-9WIIABFRg=",
+      link: "/images/hostel/womens-relaxation.jpg",
     },
   ];
 
@@ -107,19 +107,19 @@ export function Section_LibraryGallary() {
           </p>
         </div>
 
-        {/* Dynamic Masonry Grid */}
-        <div className="columns-1 md:columns-2 lg:columns-3 gap-8 space-y-8">
+        {/* Gallery Grid (3 items per row on laptop/desktop) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {womensHostelGallaryImageLinks.map((item, index) => (
             <div
               key={index}
-              className="break-inside-avoid relative group cursor-pointer transform hover:scale-[1.02] transition-all duration-500"
+              className="relative group cursor-pointer transform hover:scale-[1.02] transition-all duration-500"
             >
               {/* Image Container */}
               <div className="relative overflow-hidden rounded-2xl shadow-xl">
                 <img
                   src={item.link}
                   alt={item.title}
-                  className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-64 object-cover transition-transform duration-700 group-hover:scale-110"
                   loading="lazy"
                 />
 

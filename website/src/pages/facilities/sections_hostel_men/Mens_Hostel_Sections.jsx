@@ -1,4 +1,4 @@
-import { img_T_Hymavathi, K_Ramaneswari, sreeramesh15 } from "../../../assets";
+import { keziarani, sreeramesh15 } from "../../../assets";
 export function Section_Mens_Warden() {
   return (
     <div className="flex flex-col md:flex-row w-full min-h-[260px]">
@@ -48,14 +48,14 @@ export function Section_Womens_Warden() {
       <div className="bg-teal-700 md:w-1/4 flex flex-col items-center justify-start pt-10 pb-6">
         <img
           className="w-[210px] h-[210px] object-fill bg-white border-4 border-white mb-4 shadow-md"
-          src={img_T_Hymavathi}
-          alt="Prof. T. Hymavathi"
+          src={keziarani}
+          alt="Dr. B. Kezia Rani"
         />
         <div className="text-white font-bold text-xl mt-4 mb-1 text-center w-[90%]">
-          Prof. T. Hymavathi
+          Dr. B. Kezia Rani
         </div>
         <div className="text-white text-lg text-center w-[90%] mt-2.5">
-          Chief Warden, University Women's Hostel
+          Chief Warden, Women's Hostel
         </div>
         <div className="text-white text-base mb-1 text-center w-[90%] mt-4">
           7093008481
@@ -70,9 +70,9 @@ export function Section_Womens_Warden() {
           About The Warden
         </div>
         <div className="text-[#374151] text-base leading-relaxed text-justify">
-      Dr. T. Hymavathi serves as the Chief Warden of the University Women’s Hostel at Adikavi Nannaya University, playing a key role in ensuring the well-being and welfare of resident students. She supervises the effective administration and day-to-day operations of the hostel, maintaining a safe, supportive, and inclusive living environment.
+          Dr. B. Kezia Rani, Department of Computer Science &amp; Engineering, University College of Engineering, serves as the Chief Warden of the Women&rsquo;s Hostel at Adikavi Nannaya University, playing a key role in ensuring the well-being and welfare of resident students. She supervises the effective administration and day-to-day operations of the hostel, maintaining a safe, supportive, and inclusive living environment.
 
-Committed to student empowerment and holistic development, she promotes a culture of discipline, mutual respect, and academic motivation within the hostel community. Through her dedicated leadership, the hostel provides a nurturing atmosphere that supports students in achieving both personal growth and academic success.
+          Committed to student empowerment and holistic development, she promotes a culture of discipline, mutual respect, and academic motivation within the hostel community. Through her dedicated leadership, the hostel provides a nurturing atmosphere that supports students in achieving both personal growth and academic success.
         </div>
       </div>
     </div>
@@ -91,12 +91,9 @@ export function Section_Space() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {[
-            "https://media.istockphoto.com/id/182498079/photo/youth-hostel-dorm-room.jpg?s=1024x1024&w=is&k=20&c=gd5XwYE8KZ5mqBVrX8IoGWsKCwdx53BcgYTB9tp5rnw=",
-            "https://media.gettyimages.com/id/929432194/photo/the-barn-sutton-bonington-campus-nottingham-united-kingdom-architect-make-ltd-2015.jpg?s=1024x1024&w=gi&k=20&c=W7GW71jnBV24VEBxfqU-hv2G5tfVdC72CDfzJ3XtK8I=",
-            "https://chennai.vit.ac.in/wp-content/uploads/2020/01/hostel-banner-1536x695.jpg",
-            // "https://www.stanzaliving.com/_next/image?url=https%3A%2F%2Fasset-cdn.stanzaliving.com%2Fstanza-living%2Fimage%2Fupload%2Ff_auto%2Cq_auto%2Fe_improve%2Fe_sharpen%3A10%2Fe_saturation%3A10%2Ff_auto%2Cq_auto%2Fv1662989502%2FWebsite%2FCMS-Uploads%2Fnq3qxi2skq3tyuxcwh4x.jpg&w=1920&q=75",
-            // "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1974&auto=format&fit=crop",
-            // "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=1974&auto=format&fit=crop",
+            "/images/hostel/mens-common-room.jpg",
+            "/images/hostel/mens-dining-hall.jpg",
+            "/images/hostel/mens-study-area.jpg",
           ].map((src, idx) => (
             <div
               key={idx}
@@ -145,12 +142,9 @@ export function Section_Womens_Space() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {[
-            "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?q=80&w=1469&auto=format&fit=crop",
-            "https://images.unsplash.com/photo-1593136573819-c3b57b8caf29?q=80&w=1470&auto=format&fit=crop",
-            "https://media.gettyimages.com/id/509114480/photo/beautiful-young-woman-working-at-home.jpg?s=1024x1024&w=gi&k=20&c=a0JXjDNcMQuvOfYQeP6CeOVKzPf2z-0G-iNbr4U3i3s=",
-            // "https://media.istockphoto.com/id/1421420537/photo/peace-relax-and-happy-mindset-of-a-woman-from-indonesia-taking-a-mind-and-meditation-home.jpg?s=1024x1024&w=is&k=20&c=RkED6EynXPa-gRYwo906T5J__Bx6NkH-F-9WIIABFRg=",
-            // "https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1974&auto=format&fit=crop",
-            // "https://images.unsplash.com/photo-1593820910501-cd18f7b9b75f?q=80&w=1974&auto=format&fit=crop",
+            "/images/hostel/womens-lounge.jpg",
+            "/images/hostel/womens-kitchen.jpg",
+            "/images/hostel/womens-reading-room.jpg",
           ].map((src, idx) => (
             <div
               key={idx}

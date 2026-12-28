@@ -516,8 +516,8 @@ brief: [
     name: "Chemistry",
     profile: {
       img: jaganmohanreddy15,
-      name: "Prof. B Jagan Mohan Reddy",
-      designation: "Professor & Head, Dept. of Chemistry, Board Of Studies Chairman",
+      name: "Prof. B. Jagan Mohan Reddy",
+      designation: "Professor & Head, Dept. of Chemistry, Board Of Studies Chairman & Dean of Academic Affairs",
       phone: "",
       email: "bjr.chem@aknu.edu.in",
       qualifications: "",
@@ -546,8 +546,8 @@ brief: [
     ],
     faculty: [
       {
-        name: "Prof. B Jagan Mohan Reddy",
-        designation: "Professor & Head, Dept. of Chemistry, Board Of Studies Chairman",
+        name: "Prof. B. Jagan Mohan Reddy",
+        designation: "Professor & Head, Dept. of Chemistry, Board Of Studies Chairman & Dean of Academic Affairs",
         email: "bjr.chem@aknu.edu.in",
         img: jaganmohanreddy15, // Replace with actual image path if available
         profileLink: "#", // Replace with actual profile link if available
@@ -1182,8 +1182,8 @@ Supported by agencies including DST, RUSA, ONGC, APSCHE, and the Ministry of Ear
     name: "Mathematics",
     profile: {
       img: img_T_Hymavathi,
-      name: "Dr. T Hymavathi",
-      designation: "Head of the Department & Chairman, BOS",
+      name: "Dr. T. Hymavathi",
+      designation: "Head of the Department, Chairman, BOS & Coordinator, PM-USHA",
       phone: "+91 9849426579",
       email: "drhymavathi.math@gmail.com",
       qualifications: "B.Sc, M.Sc, CSIR NET, Ph.d",
@@ -1221,8 +1221,8 @@ Supported by agencies including DST, RUSA, ONGC, APSCHE, and the Ministry of Ear
     ],
     faculty: [
       {
-        name: "Dr. T Hymavathi",
-        designation: "Associate Professor",
+        name: "Dr. T. Hymavathi",
+        designation: "Associate Professor & Coordinator, PM-USHA",
         email: "drhymavathi.math@aknu.edu.in", // Email not provided
         img: img_T_Hymavathi, // Replace with actual image path if available
         profileLink: "#", // Replace with actual profile link if available

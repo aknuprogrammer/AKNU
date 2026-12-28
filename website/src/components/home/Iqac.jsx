@@ -355,6 +355,9 @@ export default function Iqac() {
           <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
             Director
           </div>
+          <div className="text-white text-[12px] md:text-[12px] lg:text-[13px] text-center w-full px-2 mt-1">
+            Nodal Officer – "One IIT – One University – One Technology"
+          </div>
           <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1 break-words">
             9866492711
           </div>

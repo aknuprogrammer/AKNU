@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import { BASE_URL } from "../utils/url";
 import { BackButton } from "../components/BackButton";
 import { AiOutlineFilePdf } from "react-icons/ai";
-import { img_P_Suresh_Varma, keziarani, vswamy23, K_Ramaneswari } from "../assets";
+import { img_P_Suresh_Varma, keziarani, vswamy23, jaganmohanreddy15 } from "../assets";
 import casApplication from "../assets/Academic Affairs/CAS/AKNU - CAS application 03-03-2023.docx";
 import casGoMs14 from "../assets/Academic Affairs/CAS/GO MS 14 03-03-2023.pdf";
 import casCircular from "../assets/Academic Affairs/CAS/circular cas 03-03-2023.pdf";
@@ -384,22 +384,19 @@ const AcadamicAffairs = () => {
           <div className="bg-teal-700 flex flex-col items-center justify-center pt-4 pb-4 sm:pt-5 sm:pb-5 md:pt-4 md:pb-6 lg:pt-6 lg:pb-4 px-4 sm:px-6 md:px-6 lg:px-8 w-full md:w-1/3 lg:w-1/4 shadow">
             <div className="relative w-50 h-55 sm:w-36 sm:h-50 md:w-40 md:h-50 lg:w-50 lg:h-57 overflow-hidden border-2 sm:border-[3px] md:border-4 border-white shadow-md">
               <img
-                src={K_Ramaneswari}
-                alt="Prof. K Ramaneswari"
+                src={jaganmohanreddy15}
+                alt="Prof. B. Jagan Mohan Reddy"
                 className="w-full h-full object-cover object-top"
               />
             </div>
             <div className="text-white font-bold  md:text-base lg:text-lg mt-2 text-center w-full px-2">
-             Prof. K Ramaneswari
+              Prof. B. Jagan Mohan Reddy
             </div>
             <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
-              Dean
+              Dean of Academic Affairs
             </div>
             <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1 break-words">
               dean.aa@aknu.edu.in
-            </div>
-            <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
-              +91 8074112754
             </div>
           </div>
 

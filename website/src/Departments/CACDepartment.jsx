@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 
-import { artsANDScience, jyothirmai, jyothirmainew } from "../assets";
+import { artsANDScience, uday9 } from "../assets";
 import { ChevronLeft } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { AiOutlineFilePdf } from "react-icons/ai";
@@ -131,38 +131,42 @@ actively promotes cultural, academic, and professional opportunities, ensuring t
         <div className="bg-teal-700 flex flex-col items-center justify-center pt-4 pb-4 sm:pt-5 sm:pb-5 md:pt-4 md:pb-6 lg:pt-6 lg:pb-4 px-4 sm:px-6 md:px-6 lg:px-8 w-full md:w-1/3 lg:w-1/4 shadow">
           <div className="relative w-50 h-55 sm:w-36 sm:h-50 md:w-40 md:h-50 lg:w-50 lg:h-57 overflow-hidden border-2 sm:border-[3px] md:border-4 border-white shadow-md">
             <img
-              src={jyothirmai}
-              alt="Prof. D Jyothirmai"
+              src={uday9}
+              alt="Prof. N. Udaya Bhaskar"
               className="w-full h-full object-cover object-top"
             />
           </div>
           <div className="text-white font-bold md:text-base lg:text-lg mt-2 text-center w-full px-2">
-            Prof. Dakkumalla. Jyothirmai
+            PROF. N. UDAYA BHASKAR
           </div>
-          <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
-            Principal(I/C)
-          </div>
+          {/* <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
+            Principal, University College of Arts and Commerce (UCAC)
+          </div> */}
           <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1 break-words">
-            jyothirmaiaknu@aknu.edu.in
+            principal.ucac@aknu.edu.in
           </div>
           <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
-            +91 9440787333
+            0883-2566017
+          </div>
+          <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
+            7093008471
           </div>
         </div>
 
         <div className="bg-[#f4e4c9] px-4 sm:px-5 md:px-6 lg:px-8 flex flex-col justify-center py-4 sm:py-5 md:py-4 w-full md:w-2/3 lg:w-3/4 shadow">
           <h3 className="text-lg sm:text-xl md:text-xl lg:text-2xl font-bold text-teal-800 mb-2 sm:mb-3 text-center md:text-left">
-            About the Principal
+            Professional Profile
           </h3>
           <div className="space-y-2 sm:space-y-2.5 md:space-y-3 text-[#374151] text-[14px] sm:text-[15px] md:text-[15px] lg:text-[16px] text-justify leading-5 sm:leading-6 md:leading-6">
             <p>
-              Dr. D. Jyothirmai, is a Professor of English with an overall teaching experience of 26 years at
-intermediate, graduate and post graduate levels. Besides her academic experience she covered in various
-administrative positions as Coordinator, University Library, AKNU; Assistant Dean o/o Dean,
-Academic Affairs, AKNU; Director, Directorate of Admissions AKNU; Head, Dept. of English,
-UCAC, AKNU and Chief Warden, Halls of Residence for Women, AKNU.
+              Prof. N. Udaya Bhaskar is a Professor of Commerce and Management Studies at Adikavi Nannaya University, Rajamahendravaram, Andhra Pradesh. He is an experienced academician and academic administrator with a strong commitment to excellence in higher education, research, institutional development and student welfare.
             </p>
-        
+            <p>
+              He has been actively involved in teaching, research, curriculum development and academic administration. His academic contributions include participation in university-level academic governance, curriculum design, quality enhancement initiatives and promotion of research-oriented learning. He has also served as Head of the Department for the Department of Commerce and Management Studies, Chief Warden at Adikavi Nannaya University, and currently serves as the Dean of Student Affairs and Chairman, BoS for DCMS.
+            </p>
+            <p>
+              He has 26 years of experience including 3 years of industrial experience. He is a British Council certified Master Trainer in Communication Skills. He completed 3 ICSSR Research Projects and published 65 research articles. He advocates the integration of industry-oriented knowledge, professional skills and emerging technologies into university education.
+            </p>
           </div>
         </div>
       </div>

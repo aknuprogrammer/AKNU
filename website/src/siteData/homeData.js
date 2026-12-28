@@ -117,6 +117,30 @@ const menuItems = [
             // subsubmenu: [],
             subsubsubmenu: [
               {
+                label: "Providing Educational Services",
+                href: "/certificatepdf/ISO-9001-2015-EDUCATION.pdf",
+              },
+              {
+                label: "Implementation of Greenery and Environmental Promotion Activities",
+                href: "/certificatepdf/ISO-9001-2015-ENVIRONMENT.pdf",
+              },
+              {
+                label: "Implementation of Energy Saving Practices",
+                href: "/certificatepdf/ISO-9001-2015-ENERGY.pdf",
+              },
+              {
+                label: "Gender Sensitization Audit",
+                href: "/certificatepdf/ISO-9001-2015-GSA.pdf",
+              },
+              {
+                label: "Academic Administrative Audit",
+                href: "/certificatepdf/ISO-9001-2015-AAA.pdf",
+              },
+              {
+                label: "Green and Environment Award (2026-2027)",
+                href: "/certificatepdf/ISO-9001-2015-GREEN-AWARD.pdf",
+              },
+              {
                 label: "QS RANK-AKNU",
                 href: "/certificatepdf/QS RANK-AKNU.pdf"
               },
@@ -143,26 +167,6 @@ const menuItems = [
               {
                 label: "NCTE - certificate",
                 href: "/certificatepdf/AKNU-NCTE.pdf",
-              },
-              {
-                label: "Academic Administrative Audit",
-                href: "/certificatepdf/academic_administrative_audit.pdf",
-              },
-              {
-                label: "Gender Sensitization Audit",
-                href: "/certificatepdf/gender_sensitization_audit.pdf",
-              },
-              {
-                label: "ISO 90012015",
-                href: "/certificatepdf/ISO_90012015.pdf",
-              },
-              {
-                label: "ISO 140012015",
-                href: "/certificatepdf/ISO_140012015.pdf",
-              },
-              {
-                label: "ISO 500012018",
-                href: "/certificatepdf/ISO_500012018.pdf",
               },
             ],
           },
@@ -677,12 +681,12 @@ const humansData = [
   },
   {
     id: "2",
-    name: "Prof. D. Jyothirmai",
+    name: "Prof. N. Udaya Bhaskar",
     designation: "Principal, UCAC - Professor",
     department: "COLLEGE OF ARTS & COMMERCE",
-    description: `A professor of English literature with 16 years of PG and 25 years of over all teaching experience. Have been teaching Poetry, literary criticism and theory since 2008 for the students of M.A. English. `,
-    mainImg: jyothirmai,
-    alt: "Prof. D Jyothirmai",
+    description: `Professor of Commerce and Management Studies with 26 years of experience including 3 years of industrial experience, British Council certified Master Trainer in Communication Skills, 3 completed ICSSR Research Projects and 65 published research articles.`,
+    mainImg: udhay,
+    alt: "Prof. N. Udaya Bhaskar",
   },
   // {
   //   id: "3",

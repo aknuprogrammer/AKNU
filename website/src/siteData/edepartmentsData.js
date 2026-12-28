@@ -330,8 +330,8 @@ The department takes pride in its alumni, who are working in various countries i
         // ],
       },
       {
-        name: "Dr. V Persis",
-        designation: "Associate Professor",
+        name: "Dr. V. Persis",
+        designation: 'Associate Professor, Director, IQAC & Nodal Officer – "One IIT – One University – One Technology"',
         email: "persisvoola.cse@aknu.edu.in",
         img: persiss,
         profileLink: "Click Here",
@@ -341,13 +341,14 @@ The department takes pride in its alumni, who are working in various countries i
           { label: "M.Tech.", value: "Qualified" },
         ],
         experience:
-          "She has over two decades of teaching experience, served as Principal of University College of Engineering and is currently holding the position of Director, IQAC",
+          'She has over two decades of teaching experience, served as Principal of University College of Engineering and is currently holding the position of Director, IQAC and Nodal Officer for the "One IIT – One University – One Technology" linkages framework',
         publications:
           "Journals published: National: 3, International - 13. Conferences presented: National - 3, International: 7, PhdsGuided: 1, Books Authored: 1, Awards: 2: 1. Associate Fellow, AP Akademi of Sciences, 2016 2. Best Faculty in the category of Contemporary Subjects, CSI Mumbai, 2019, Collaborations with National/International Institutions: 2, Patents (Awarded/Published): 7, Workshops/Conferences/Seminars: Organized: 10, Attended: 25",
         brief: [
           "Dr. V. Persis is an Associate Professor in the Department of Computer Science and Engineering at the University College of Engineering, Adikavi Nannaya University, Andhra Pradesh With a PhD in Computer Science and Engineering from Acharya Nagarjuna University and an MTech in Data Science from BITS Pilani (Work Integrated Learning Programme).",
           "Her research interests include Requirements Engineering, Data Science and Quantum Technology.",
           "She has over two decades of teaching experience, served as Principal of University College of Engineering and is currently holding the position of Director, IQAC. Her research publication can be found indexed in dblp, scopus, research gate and six research scholars are currently working under her guidamce.",
+          'She also serves as Nodal Officer for the "One IIT – One University – One Technology" linkages framework, coordinating data validation, consultations, linkage finalization and implementation.',
           "Dr. Persis has organized numerous workshops, seminars and also delivers technical talks in the events. Dr. V Persis has contributed extensively to teaching, research, administration, and technical education development.",
         ],
       },
@@ -374,8 +375,8 @@ The department takes pride in its alumni, who are working in various countries i
         ],
       },
       {
-        name: "Dr. B Kezia Rani",
-        designation: "Principal & Associate Professor",
+        name: "Dr. B. Kezia Rani",
+        designation: "Principal, Associate Professor & Chief Warden, Women's Hostel",
         email: "kezia.cse@aknu.edu.in",
         img: keziarani,
         profileLink: "Click Here",
