@@ -143,14 +143,14 @@ actively promotes cultural, academic, and professional opportunities, ensuring t
             Principal, University College of Arts and Commerce (UCAC)
           </div> */}
           <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1 break-words">
-            principal.ucac@aknu.edu.in
+            nub.cms@aknu.edu.in
           </div>
           <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
-            0883-2566017
+           9490450510
           </div>
-          <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
+          {/* <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
             7093008471
-          </div>
+          </div> */}
         </div>
 
         <div className="bg-[#f4e4c9] px-4 sm:px-5 md:px-6 lg:px-8 flex flex-col justify-center py-4 sm:py-5 md:py-4 w-full md:w-2/3 lg:w-3/4 shadow">
