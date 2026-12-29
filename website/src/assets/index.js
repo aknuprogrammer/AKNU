@@ -79,6 +79,7 @@ import uvi from "./collaborations/uvi-logo.png";
 // tpg campus dep
 
 import TPGCampus from "./tpg-campus/tadepalli_campus.jpeg";
+import tpgCampusNew from "./tpg-campus/tpgCampus.png";
 import sriramudu from "./tpg-campus/chemistry/Dr. B. Sri Ramudu.jpg";
 
 import nagababu from "./tpg-campus/chemistry/Dr. Chatla Naga Babu.jpg";
@@ -100,6 +101,7 @@ import satyanarayana from "./tpg-campus/physics/3-G-Satyanarayana-Image.jpg";
 import venkataprasad from "./tpg-campus/physics/Dr.Venkata Prasad.jpg";
 
 // Pharmaceutical Sciences
+import profVenuSampath from "./tpg-campus/prof.venuGopal.png";
 import heerabattu from "./tpg-campus/ps/Dr. Heera Battu.jpg";
 import nithiyanandreddy from "./tpg-campus/ps/Mr. K. Nithiyanand Reddy.jpg";
 import surendrababu from "./tpg-campus/ps/Mr. Lagu Surendra Babu.jpg";
@@ -1601,6 +1603,8 @@ export {
   venkataprasad,
   madanmohan,
   TPGCampus,
+  tpgCampusNew,
+  profVenuSampath,
   sriramudu,
   nagababu,
   ramamohan,

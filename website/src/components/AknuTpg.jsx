@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { TPGCampus } from "@/assets";
+import { tpgCampusNew } from "@/assets";
 import { tadigadapaCompusDepartments } from "../siteData/departmentsData";
 import DepartmentSeminars from "./DepartmentSeminars.jsx";
 import { AiOutlineFilePdf } from "react-icons/ai";
@@ -429,9 +429,9 @@ const AknuTpg = () => {
       <div className="flex flex-col gap-8 mb-6">
         <div className="relative flex justify-center -mx-4 sm:-mx-16">
           <img
-            src={TPGCampus}
-            alt="College of Education"
-            className="h-120 w-full object-fill"
+            src={tpgCampusNew}
+            alt="AKNU Tadepalligudem Campus"
+            className="w-full h-auto block"
           />
           {/* <div className="absolute inset-x-0 bottom-0 flex items-center justify-center rounded-b-lg">
               <blockquote className="text-white text-center px-6 text-xl font-semibold italic max-w-3xl py-4">

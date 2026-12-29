@@ -63,7 +63,7 @@ import {
   kakinadaCampus,
   accolades,
   tadepalligudemCampus,
-  TPGCampus,
+  tpgCampusNew,
 } from "../assets";
 import { useFolderFiles } from "../utils/pdfLocation";
 import { certificates } from "../utils/url";
@@ -278,10 +278,14 @@ const menuItems = [
           { label: "College of Science & Technology", href: "/STdepartment" }, ///sub menu need to be added
           { label: "College of Engineering", href: "/Engdepartment" }, ///sub menu need to be added
           { label: "College of Education", href: "/Edudepartment" }, ///sub menu need to be added
-          // { label: "College of Pharmacy ", href: "/EduPharmacy" },
+        
           {
             label: "AKNU Tadepalligudem Campus",
             href: "/tadepalligudem/campus-life",
+          },
+            {
+            label: "AKNU College of Pharmaceutical Sciences, Tadepalligudem",
+            href: "/EduPharmacy",
           },
           { label: "AKNU MSN Campus Kakinada", href: "/kakinada/campus-life" },
         ],
@@ -895,7 +899,7 @@ const campusData = [
   },
   {
     name: "Tadepalligudem",
-    image: TPGCampus,
+    image: tpgCampusNew,
     description:
       "The Tadepalligudem campus stands out with its focus on agricultural innovation, sustainable practices, and a close-knit academic community.",
     link: "/tadepalligudem/campus-life",

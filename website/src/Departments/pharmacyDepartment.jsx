@@ -1,15 +1,7 @@
 import React, { useEffect, useState } from "react";
 import {
-  artsANDScience,
-  ashok,
-  ashok28,
-  jyothirmainew,
-  tashok,
-} from "../assets";
-import { ChevronLeft } from "lucide-react";
-import { useNavigate } from "react-router-dom";
-import { AiOutlineFilePdf } from "react-icons/ai";
-import {
+  TPGCampus,
+  profVenuSampath,
   samanthulalikitha,
   heerabattu,
   surendrababu,
@@ -18,6 +10,7 @@ import {
   aruna,
   pharmacyPdf,
 } from "../assets";
+import { AiOutlineFilePdf } from "react-icons/ai";
 import { BackButton } from "../components/BackButton";
 import DepartmentSeminars from "../components/DepartmentSeminars.jsx";
 // Import pharmacy faculty images (replace with actual imports)
@@ -51,8 +44,6 @@ function InnerDropdown({ title, isOpen, onClick, children }) {
 }
 
 export default function PharmacyDepartment() {
-  const navigate = useNavigate();
-
   const [openDept, setOpenDept] = useState(null);
   const [innerOpen, setInnerOpen] = useState({});
   const [openProfile, setOpenProfile] = useState(null);
@@ -69,7 +60,7 @@ export default function PharmacyDepartment() {
       qualifications: "",
     },
     about:
-      "The Department of Pharmaceutical Sciences was established in 2019 recognized by the Govt. of Andhra Pradesh, which is the Govt Pharmacy University located in the area of Tadepalligudem, West Godavari Dist. which helps better to serve the needs of students, located in and around Coastal region especially for students living in rural areas. Profession of Pharmaceutical Sciences has been one of the most dynamic/interesting field in the healthcare system that has undergone many developments for the welfare of people. Pharmacy profession is responsible for the appropriate use of medications and services in order to achieve optimal therapeutic outcomes. As a Pharmacist there are professional opportunities in public and private sectors within Hospitals, Pharmaceutical industry, Community centres, Central and State government research centres. AKNU College of Pharmaceutical Sciences is dedicated to provide efficient infrastructure, laboratories and equipment's to develop the students as efficient and eminent pharmacists. The University has expanded with outstanding infrastructure of classrooms, labs, seminar halls, sprawling playground, and massive women's hostel with the extent of about 6 acres dedicated exclusively for the Pharmacy course makes the teaching learning process a pleasurable experience. The entire campus is Wi-Fi enabled with uninterrupted power and water supply.",
+      "The AKNU College of Pharmaceutical Sciences was established in 2019 recognized by the Govt. of Andhra Pradesh approved by PCI-New Delhi, which is the Govt Pharmacy College located at University Campus in the area of Tadepalligudem, West Godavari Dist. which helps better to serve the needs of students, located in and around Coastal region especially for students living in rural areas. Profession of Pharmaceutical Sciences has been one of the most dynamic/interesting field in the healthcare system that has undergone many developments for the welfare of people. Pharmacy profession is responsible for the appropriate use of medications and services in order to achieve optimal therapeutic outcomes. As a Pharmacist there are professional opportunities in public and private sectors within Hospitals, Pharmaceutical industry, Community centres, Central and State government research centres. AKNU College of Pharmaceutical Sciences is dedicated to provide efficient infrastructure, laboratories and equipment's to develop the students as efficient and eminent pharmacists. The University has expanded with outstanding infrastructure of classrooms, labs, seminar halls, sprawling playground, and massive women's hostel with the extent of about 6 acres dedicated exclusively for the Pharmacy course makes the teaching learning process a pleasurable experience. The entire campus is Wi-Fi enabled with uninterrupted power and water supply.",
     vision:
       "To be recognized as a top-tier pharmacy institute for excellence in providing an effective educational experience, research activities, continuous professional development for pharmacists, and providing incredible patient care with new drug development technologies.",
     mission: [
@@ -205,11 +196,19 @@ export default function PharmacyDepartment() {
 
   return (
     <div>
-      <div className="relative w-full h-56 sm:h-72 md:h-96 overflow-hidden">
+      <div className="relative w-full overflow-hidden bg-gray-100">
+          <div className="flex items-r justify-center w-full m-3">
+            <h2 className="text-2xl sm:text-3xl font-bold text-teal-800 mb-1 ">
+          ADIKAVI NANNAYA UNIVERSITY COLLEGE OF PHARMACEUTICAL SCIENCES
+        </h2>
+          </div>
+        {/* <p className="text-base sm:text-lg font-medium text-teal-700 mb-6 flex items-r justify-center bg-white/80 w-full">
+          Tadepalligudem, W.G. Dt. - 534101
+        </p> */}
         <img
-          src="https://images.shiksha.com/mediadata/images/1488864071php7VkyND.jpeg"
-          alt="Pharmacy College"
-          className="object-cover w-full h-full"
+          src={TPGCampus}
+          alt="AKNU College of Pharmaceutical Sciences, Tadepalligudem"
+          className="w-full h-auto block"
         />
       </div>
 
@@ -218,20 +217,12 @@ export default function PharmacyDepartment() {
       </div>
 
       <div className="px-4 sm:px-16 mb-2 text-teal-700 text-left">
-        <h2 className="text-3xl sm:text-3xl font-bold text-teal-800 mb-6">
-          About the College of Pharmaceutical Sciences
+        <h2 className="text-2xl sm:text-3xl font-bold text-teal-800 mb-1">
+         About the Campus
         </h2>
+      
         <p className="text-[#303630] text-justify text-[16px]">
-          The Department of Pharmaceutical Sciences was established in 2019
-          recognized by the Govt. of Andhra Pradesh, which is the Govt Pharmacy
-          University located in the area of Tadepalligudem, West Godavari Dist.
-          which helps better to serve the needs of students, located in and
-          around Coastal region especially for students living in rural areas.
-          Profession of Pharmaceutical Sciences has been one of the most
-          dynamic/interesting field in the healthcare system that has undergone
-          many developments for the welfare of people. Pharmacy profession is
-          responsible for the appropriate use of medications and services in
-          order to achieve optimal therapeutic outcomes.
+          The AKNU College of Pharmaceutical Sciences was established in 2019 recognized by the Govt. of Andhra Pradesh approved by PCI-New Delhi, which is the Govt Pharmacy College located at University Campus in the area of Tadepalligudem, West Godavari Dist. which helps better to serve the needs of students, located in and around Coastal region especially for students living in rural areas. Profession of Pharmaceutical Sciences has been one of the most dynamic/interesting field in the healthcare system that has undergone many developments for the welfare of people. Pharmacy profession is responsible for the appropriate use of medications and services in order to achieve optimal therapeutic outcomes. As a Pharmacist there are professional opportunities in public and private sectors within Hospitals, Pharmaceutical industry, Community centres, Central and State government research centres. AKNU College of Pharmaceutical Sciences is dedicated to provide efficient infrastructure, laboratories and equipment's to develop the students as efficient and eminent pharmacists. The University has expanded with outstanding infrastructure of classrooms, labs, seminar halls, sprawling playground, and massive women's hostel with the extent of about 6 acres dedicated exclusively for the Pharmacy course makes the teaching learning process a pleasurable experience. The entire campus is Wi-Fi enabled with uninterrupted power and water supply.
         </p>
       </div>
 
@@ -241,21 +232,24 @@ export default function PharmacyDepartment() {
 
       <div className="flex flex-col md:flex-row mt-4 sm:mt-6 px-4 sm:px-16">
         <div className="bg-teal-700 flex flex-col items-center justify-center pt-4 pb-4 sm:pt-5 sm:pb-5 md:pt-4 md:pb-6 lg:pt-6 lg:pb-4 px-4 sm:px-6 md:px-6 lg:px-8 w-full md:w-1/3 lg:w-1/4 shadow">
-          <div className="relative w-50 h-55 sm:w-36 sm:h-50 md:w-40 md:h-50 lg:w-50 lg:h-57 overflow-hidden border-2 sm:border-[3px] md:border-4 border-white shadow-md">
+          <div className="relative w-50 h-55 sm:w-36 sm:h-50 md:w-40 md:h-50 lg:w-50 lg:h-57 overflow-hidden border-2 sm:border-[3px] md:border-4 border-white shadow-md bg-white">
             <img
-              src={tashok}
-              alt="Prof. T. Ashok"
+              src={profVenuSampath}
+              alt="Prof. Venu Sampath Kumar Golla"
               className="w-full h-full object-cover object-top"
             />
           </div>
           <div className="text-white font-bold md:text-base lg:text-lg mt-2 text-center w-full px-2">
-            Prof. T. Ashok
+            Prof. Venu Sampath Kumar Golla
+          </div>
+          <div className="text-white text-[13px] md:text-[13px] lg:text-[14px] text-center w-full px-2 mt-1">
+            M.Pharm., Ph.D., PDF
           </div>
           <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1">
             Principal
           </div>
-          <div className="text-white text-[14px] md:text-[14px] lg:text-[16px] text-center w-full px-2 mt-1 break-words">
-            principal.tpg@aknu.edu.in
+          <div className="text-white text-[13px] md:text-[13px] lg:text-[14px] text-center w-full px-2 mt-1 break-words">
+            AKNU College of Pharmaceutical Sciences
           </div>
         </div>
 
@@ -265,26 +259,23 @@ export default function PharmacyDepartment() {
           </h3>
           <div className="space-y-2 sm:space-y-2.5 md:space-y-3 text-[#374151] text-[14px] sm:text-[15px] md:text-[15px] lg:text-[16px] text-justify leading-5 sm:leading-6 md:leading-6">
             <p>
-              Prof. T. Ashok is an experienced academic leader at Adikavi Nannaya
-              University, currently serving as the Principal of the Tadepalligudem
-              campus (also known as TPG Campus). His tenure in senior
-              administrative roles—including multiple terms as Registrar—reflects
-              his experience in university governance, academic planning, and
-              institutional management.
-            </p>
-            <p>
-              At the Tadepalligudem campus, he guides
-              academic departments, supports faculty coordination, and fosters
-              initiatives for academic excellence and student development. His
-              leadership enhances the educational and operational standards of
-              AKNU's regional campus.
+              Prof. Venu Sampath Kumar Golla, Principal, Adikavi Nannaya
+              University College of Pharmaceutical Sciences. He studied B.Pharm,
+              M.Pharm and was awarded Ph.D from the A.U College of
+              Pharmaceutical Sciences, Andhra University. His specialization in
+              Post-Graduation is Pharmacognosy &amp; Phyto-Chemistry. He did
+              Ph.D in the area of Phyto-Pharmacology and he has more than 20
+              years of teaching and research experience in the field of
+              pharmaceutical sciences. He published several research papers in
+              the area of Phyto-Pharmacology and other branches of
+              Pharmaceutical Sciences in national and international journals.
             </p>
           </div>
         </div>
       </div>
 
       <h2 className="text-3xl sm:text-3xl font-bold text-teal-800 px-4 sm:px-16 text-left mb-6 mt-10">
-        Departments
+        College Details
       </h2>
 
       <div className="px-4 sm:px-16">
@@ -293,11 +284,10 @@ export default function PharmacyDepartment() {
             className="w-full text-left py-3 px-4 bg-teal-700 text-white font-semibold text-lg flex justify-between items-center"
             onClick={() => setOpenDept(openDept === 0 ? null : 0)}
           >
-            {pharmacyDepartment.name}
+            AKNU College of Pharmaceutical Sciences
             <span
-              className={`transform transition-transform duration-300 ${
-                openDept === 0 ? "rotate-180" : "rotate-0"
-              }`}
+              className={`transform transition-transform duration-300 ${openDept === 0 ? "rotate-180" : "rotate-0"
+                }`}
             >
               ▼
             </span>
@@ -341,7 +331,7 @@ export default function PharmacyDepartment() {
 
                 <div className="px-4 sm:px-5 md:px-6 lg:px-8 flex flex-col justify-center py-4 sm:py-5 md:py-4 w-full md:w-2/3 lg:w-3/4 shadow">
                   <h3 className="text-lg sm:text-xl md:text-xl lg:text-2xl font-bold text-teal-800 mb-2 sm:mb-3 text-center md:text-left">
-                    About Department
+                    About the College
                   </h3>
                   <div className="space-y-2 sm:space-y-2.5 md:space-y-3 text-[#374151] text-[14px] sm:text-[15px] md:text-[15px] lg:text-[16px] text-justify leading-5 sm:leading-6 md:leading-6">
                     {pharmacyDepartment.about}
@@ -474,7 +464,7 @@ export default function PharmacyDepartment() {
         <div className="fixed inset-0 z-1000 flex items-center justify-center">
           <div
             className="fixed inset-0 bg-white/30 backdrop-blur-md transition-all duration-200"
-            // onClick={handleCloseProfile}
+          // onClick={handleCloseProfile}
           />
           <div className="relative bg-white rounded-lg shadow-lg p-8 w-[700px] mx-auto z-10 flex flex-col items-center max-h-[90vh] overflow-y-auto">
             <button

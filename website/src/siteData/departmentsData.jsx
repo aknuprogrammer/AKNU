@@ -2777,183 +2777,183 @@ const tadigadapaCompusDepartments = [
       },
     ],
   },
-  {
-    name: "Pharmaceutical Sciences",
-    profile: {
-      img: likhitha, // Replace with actual img if available
-      name: "Mrs. SAMANTHULA LIKHITHA",
-      designation: "Course Co-ordinator",
-      phone: "95057 00254",
-      email: "pharmacy.tpg@aknu.edu.in",
-      qualifications: " M. Pharmacy,(PhD)",
-    },
-    programsOffered: [
-      {
-        sno: 1,
-        name: "B.Pharmacy",
-        syllabus: "https://aknu.edu.in/TPGCAMPUS/Syllabus/PHARMACY.pdf",
-        intake: 60,
-      },
-    ],
-    about: `The Department of Pharmaceutical Sciences was established in 2019 recognized by the Govt. of Andhra Pradesh, which is the Govt Pharmacy University located in the area of Tadepalligudem, West Godavari Dist. which helps better to serve the needs of students, located in and around Coastal region especially for students living in rural areas.
+//   {
+//     name: "Pharmaceutical Sciences",
+//     profile: {
+//       img: likhitha, // Replace with actual img if available
+//       name: "Mrs. SAMANTHULA LIKHITHA",
+//       designation: "Course Co-ordinator",
+//       phone: "95057 00254",
+//       email: "pharmacy.tpg@aknu.edu.in",
+//       qualifications: " M. Pharmacy,(PhD)",
+//     },
+//     programsOffered: [
+//       {
+//         sno: 1,
+//         name: "B.Pharmacy",
+//         syllabus: "https://aknu.edu.in/TPGCAMPUS/Syllabus/PHARMACY.pdf",
+//         intake: 60,
+//       },
+//     ],
+//     about: `The AKNU College of Pharmaceutical Sciences was established in 2019 recognized by the Govt. of Andhra Pradesh, which is the Govt Pharmacy University located in the area of Tadepalligudem, West Godavari Dist. which helps better to serve the needs of students, located in and around Coastal region especially for students living in rural areas.
 
-Profession of Pharmaceutical Sciences has been one of the most dynamic/interesting field in the healthcare system that has undergone many developments for the welfare of people. Pharmacy profession is responsible for the appropriate use of medications and services in order to achieve optimal therapeutic outcomes.
+// Profession of Pharmaceutical Sciences has been one of the most dynamic/interesting field in the healthcare system that has undergone many developments for the welfare of people. Pharmacy profession is responsible for the appropriate use of medications and services in order to achieve optimal therapeutic outcomes.
 
-As a Pharmacist there are professional opportunities in public and private sectors within Hospitals, Pharmaceutical industry, Community centres, Central and State government research centres. The department continues to strive for excellence in teaching, research, and community engagement. Through innovative pedagogical approaches, collaborative research initiatives, and strong industry partnerships, the department aims to produce well-rounded graduates who are equipped to meet the challenges of the modern pharmaceutical world and contribute meaningfully to healthcare and society.`,
-    // vision:
-    //   "To be recognized as a top-tier pharmacy institute for excellence in providing an effective educational experience, research activities, continuous professional development for pharmacists, and providing incredible patient care with new drug development technologies.",
-    // mission: [
-    //   "☛ To implement innovative teaching methodologies and provide enormous support to students for their best performance",
-    //   "☛ To promote pharmaceutical research programs through the use of state-of-the-art scientific and computing equipment and research facilities.",
-    //   "☛ To educate patients and healthcare professionals on the safe use of medications.",
-    //   "☛ To create an environment eco-friendly campus and to promote the health and well-being of the public locally and globally.",
-    // ],
-    programsOffered: [{ sno: 1, name: "	B.Pharmacy", syllabus: "", intake: 60 }],
-    faculty: [
-      {
-        name: "Dr. Heera Battu",
-        designation: "Assistant Professor(Ad-hoc)",
-        email: "heera.pharmacy@aknu.edu.in",
-        img: heerabattu,
-        profileLink: null,
-        qualifications: [
-          { label: "M. Pharmacy", value: "Qualified" },
-          { label: "Ph.D.", value: "Qualified" },
-        ],
-        experience: "12 years of professional and teaching experience.",
-        publications:
-          "Published 2 national and 25 international research papers. Presented 9 national and 9 international conference papers. Holds 4 patents and has participated in 35 workshops, conferences, and seminars.",
-        brief: [
-          "Department: Pharmaceutical Sciences.",
-          "Designation: Assistant Professor (Adhoc).",
-          "Phone: 9885022911.",
-          "Email: heera.pharmacy@aknu.edu.in.",
-          "Administrative Experience: 3.4 years.",
-          "Patents: 4 granted.",
-          "Awards: 4 received.",
-          "Memberships: 3 professional bodies.",
-          "Workshops/Conferences Organized: 2.",
-          "Workshops/Conferences Attended: 35.",
-          "Invited Talks: 2 delivered.",
-          "Date of Birth: 25-08-1988.",
-        ],
-      },
-      // {
-      //   name: "Dr. Lagu Surendra Babu",
-      //   designation: "Assistant Professor(Ad-hoc)",
-      //   email: "lsb.pharmacy@aknu.edu.in",
-      //   img: surendrababu,
-      //   profileLink: null,
-      //   qualifications: [
-      //     { label: "M. Pharmacy", value: "Pharmaceutical Chemistry" },
-      //     { label: "Ph.D.", value: "Pharmaceutical Sciences" },
-      //   ],
-      //   experience:
-      //     "9.7 years of professional and teaching experience, including service at CDSCO.",
-      //   publications:
-      //     "Published 30 national and 5 international research papers. Presented 25 national and 2 international conference papers. Holds 7 patents and has participated in 15 workshops, 40 conferences, and 20 seminars.",
-      //   brief: [
-      //     "Department: Pharmaceutical Sciences.",
-      //     "Designation: Assistant Professor (Ad Hoc).",
-      //     "Phone: 8341405043.",
-      //     "Email: lsbabu033@gmail.com.",
-      //     "Administrative Experience: Worked with PCI, NAAC, and NABI committees.",
-      //     "Patents: 7 granted.",
-      //     "Books Authored: 5.",
-      //     "Awards: 3 received.",
-      //     "Memberships: 3 professional bodies.",
-      //     "Workshops/Conferences Organized: 3 workshops and 2 conferences.",
-      //     "Workshops/Conferences/Seminars Attended: 15 workshops, 40 conferences, 20 seminars.",
-      //     "Invited Talks: 2 sessions, 1 as resource person.",
-      //     "Date of Birth: 20-12-1993.",
-      //   ],
-      // },
-      // {
-      //   name: "Dr. K. Nithiyananthan",
-      //   designation: "Assistant Professor(Ad-hoc) & Placement Officer",
-      //   email: "knr.pharmacy@aknu.edu.in",
-      //   img: nithiyanandreddy,
-      //   profileLink: null,
-      //   qualifications: [
-      //     { label: "M. Pharmacy", value: "Pharmaceutical Sciences" },
-      //     { label: "Ph.D.", value: "Pharmaceutical Sciences" },
-      //   ],
-      //   experience:
-      //     "25 years of professional and teaching experience in the field of Pharmaceutical Sciences.",
-      //   publications:
-      //     "Published 10 international research papers. Presented 4 national and 4 international conference papers. Holds 1 patent and has attended 10 workshops, conferences, and seminars.",
-      //   brief: [
-      //     "Department: Pharmaceutical Sciences.",
-      //     "Designation: Assistant Professor (Ad Hoc).",
-      //     "Phone: 9440368039.",
-      //     "Email: knr.pharmacy@aknu.edu.in.",
-      //     "Administrative Experience: 12 years of service in various academic and administrative roles.",
-      //     "Books Authored: 2.",
-      //     "Patent: 1 granted.",
-      //     "Memberships: 1 professional body.",
-      //     "Workshops/Conferences/Seminars Organized: 2.",
-      //     "Workshops/Conferences/Seminars Attended: 10.",
-      //     "Invited Talks: 13 sessions.",
-      //     "Date of Birth: 15-05-1973.",
-      //   ],
-      // },
-      {
-        name: "Mrs. S. Likhitha",
-        designation: "Assistant Professor(Ad-hoc) & Course Coordinator",
-        email: "likhitha.pharmacy@aknu.edu.in",
-        img: likhitha,
-        profileLink: null,
-        qualifications: [
-          { label: "Ph.D.", value: "Pursuing" },
-          { label: "M. Pharmacy", value: "Qualified" },
-        ],
-        experience:
-          "5 years and 5 months of professional and teaching experience in the field of Pharmaceutical Sciences.",
-        publications:
-          "Published 6 research papers (1 national, 5 international). Presented 6 conference papers (4 national, 2 international). Holds 1 patent and has attended 25 workshops, conferences, and seminars.",
-        brief: [
-          "Department: Pharmacy.",
-          "Designation: Assistant Professor (Ad Hoc).",
-          "Phone: 9505700254.",
-          "Email: likhitha.pharmacy@aknu.edu.in.",
-          "Administrative Experience: 4 years in academic responsibilities.",
-          "Books Authored: 1.",
-          "Patent: 1 granted.",
-          "Awards: 2 recognitions.",
-          "Memberships: Member of 2 professional bodies.",
-          "Workshops/Conferences/Seminars Organized: 2.",
-          "Workshops/Conferences/Seminars Attended: 25.",
-          "Invited Talks: 2 sessions.",
-          "Date of Birth: 01-08-1995.",
-        ],
-      },
-      {
-        name: "Mrs. P. Aruna",
-        designation: "Assistant Professor(Ad-hoc)",
-        email: "aruna.pharmacy@aknu.edu.in",
-        img: aruna,
-        profileLink: null,
-        qualifications: [
-          { label: "M. Pharmacy", value: "Pharmaceutical Sciences" },
-          { label: "Ph.D.", value: "Pursuing" },
-        ],
-        experience:
-          "7 years of professional and teaching experience in Pharmaceutical Sciences.",
-        publications:
-          "Published 1 international research paper and presented 1 national conference paper. Attended 2 workshops, conferences, and seminars.",
-        brief: [
-          "Department: Pharmaceutical Sciences.",
-          "Designation: Assistant Professor (Ad Hoc).",
-          "Phone: 99496 62064.",
-          "Email: aruna.pharmacy@aknu.edu.in.",
-          "Administrative Experience: 8 months in academic responsibilities.",
-          "Workshops/Conferences/Seminars Organized: 1.",
-          "Workshops/Conferences/Seminars Attended: 2.",
-          "Date of Birth: 05-09-1992.",
-        ],
-      },
-    ],
-  },
+// As a Pharmacist there are professional opportunities in public and private sectors within Hospitals, Pharmaceutical industry, Community centres, Central and State government research centres. The department continues to strive for excellence in teaching, research, and community engagement. Through innovative pedagogical approaches, collaborative research initiatives, and strong industry partnerships, the department aims to produce well-rounded graduates who are equipped to meet the challenges of the modern pharmaceutical world and contribute meaningfully to healthcare and society.`,
+//     // vision:
+//     //   "To be recognized as a top-tier pharmacy institute for excellence in providing an effective educational experience, research activities, continuous professional development for pharmacists, and providing incredible patient care with new drug development technologies.",
+//     // mission: [
+//     //   "☛ To implement innovative teaching methodologies and provide enormous support to students for their best performance",
+//     //   "☛ To promote pharmaceutical research programs through the use of state-of-the-art scientific and computing equipment and research facilities.",
+//     //   "☛ To educate patients and healthcare professionals on the safe use of medications.",
+//     //   "☛ To create an environment eco-friendly campus and to promote the health and well-being of the public locally and globally.",
+//     // ],
+//     programsOffered: [{ sno: 1, name: "	B.Pharmacy", syllabus: "", intake: 60 }],
+//     faculty: [
+//       {
+//         name: "Dr. Heera Battu",
+//         designation: "Assistant Professor(Ad-hoc)",
+//         email: "heera.pharmacy@aknu.edu.in",
+//         img: heerabattu,
+//         profileLink: null,
+//         qualifications: [
+//           { label: "M. Pharmacy", value: "Qualified" },
+//           { label: "Ph.D.", value: "Qualified" },
+//         ],
+//         experience: "12 years of professional and teaching experience.",
+//         publications:
+//           "Published 2 national and 25 international research papers. Presented 9 national and 9 international conference papers. Holds 4 patents and has participated in 35 workshops, conferences, and seminars.",
+//         brief: [
+//           "Department: Pharmaceutical Sciences.",
+//           "Designation: Assistant Professor (Adhoc).",
+//           "Phone: 9885022911.",
+//           "Email: heera.pharmacy@aknu.edu.in.",
+//           "Administrative Experience: 3.4 years.",
+//           "Patents: 4 granted.",
+//           "Awards: 4 received.",
+//           "Memberships: 3 professional bodies.",
+//           "Workshops/Conferences Organized: 2.",
+//           "Workshops/Conferences Attended: 35.",
+//           "Invited Talks: 2 delivered.",
+//           "Date of Birth: 25-08-1988.",
+//         ],
+//       },
+//       // {
+//       //   name: "Dr. Lagu Surendra Babu",
+//       //   designation: "Assistant Professor(Ad-hoc)",
+//       //   email: "lsb.pharmacy@aknu.edu.in",
+//       //   img: surendrababu,
+//       //   profileLink: null,
+//       //   qualifications: [
+//       //     { label: "M. Pharmacy", value: "Pharmaceutical Chemistry" },
+//       //     { label: "Ph.D.", value: "Pharmaceutical Sciences" },
+//       //   ],
+//       //   experience:
+//       //     "9.7 years of professional and teaching experience, including service at CDSCO.",
+//       //   publications:
+//       //     "Published 30 national and 5 international research papers. Presented 25 national and 2 international conference papers. Holds 7 patents and has participated in 15 workshops, 40 conferences, and 20 seminars.",
+//       //   brief: [
+//       //     "Department: Pharmaceutical Sciences.",
+//       //     "Designation: Assistant Professor (Ad Hoc).",
+//       //     "Phone: 8341405043.",
+//       //     "Email: lsbabu033@gmail.com.",
+//       //     "Administrative Experience: Worked with PCI, NAAC, and NABI committees.",
+//       //     "Patents: 7 granted.",
+//       //     "Books Authored: 5.",
+//       //     "Awards: 3 received.",
+//       //     "Memberships: 3 professional bodies.",
+//       //     "Workshops/Conferences Organized: 3 workshops and 2 conferences.",
+//       //     "Workshops/Conferences/Seminars Attended: 15 workshops, 40 conferences, 20 seminars.",
+//       //     "Invited Talks: 2 sessions, 1 as resource person.",
+//       //     "Date of Birth: 20-12-1993.",
+//       //   ],
+//       // },
+//       // {
+//       //   name: "Dr. K. Nithiyananthan",
+//       //   designation: "Assistant Professor(Ad-hoc) & Placement Officer",
+//       //   email: "knr.pharmacy@aknu.edu.in",
+//       //   img: nithiyanandreddy,
+//       //   profileLink: null,
+//       //   qualifications: [
+//       //     { label: "M. Pharmacy", value: "Pharmaceutical Sciences" },
+//       //     { label: "Ph.D.", value: "Pharmaceutical Sciences" },
+//       //   ],
+//       //   experience:
+//       //     "25 years of professional and teaching experience in the field of Pharmaceutical Sciences.",
+//       //   publications:
+//       //     "Published 10 international research papers. Presented 4 national and 4 international conference papers. Holds 1 patent and has attended 10 workshops, conferences, and seminars.",
+//       //   brief: [
+//       //     "Department: Pharmaceutical Sciences.",
+//       //     "Designation: Assistant Professor (Ad Hoc).",
+//       //     "Phone: 9440368039.",
+//       //     "Email: knr.pharmacy@aknu.edu.in.",
+//       //     "Administrative Experience: 12 years of service in various academic and administrative roles.",
+//       //     "Books Authored: 2.",
+//       //     "Patent: 1 granted.",
+//       //     "Memberships: 1 professional body.",
+//       //     "Workshops/Conferences/Seminars Organized: 2.",
+//       //     "Workshops/Conferences/Seminars Attended: 10.",
+//       //     "Invited Talks: 13 sessions.",
+//       //     "Date of Birth: 15-05-1973.",
+//       //   ],
+//       // },
+//       {
+//         name: "Mrs. S. Likhitha",
+//         designation: "Assistant Professor(Ad-hoc) & Course Coordinator",
+//         email: "likhitha.pharmacy@aknu.edu.in",
+//         img: likhitha,
+//         profileLink: null,
+//         qualifications: [
+//           { label: "Ph.D.", value: "Pursuing" },
+//           { label: "M. Pharmacy", value: "Qualified" },
+//         ],
+//         experience:
+//           "5 years and 5 months of professional and teaching experience in the field of Pharmaceutical Sciences.",
+//         publications:
+//           "Published 6 research papers (1 national, 5 international). Presented 6 conference papers (4 national, 2 international). Holds 1 patent and has attended 25 workshops, conferences, and seminars.",
+//         brief: [
+//           "Department: Pharmacy.",
+//           "Designation: Assistant Professor (Ad Hoc).",
+//           "Phone: 9505700254.",
+//           "Email: likhitha.pharmacy@aknu.edu.in.",
+//           "Administrative Experience: 4 years in academic responsibilities.",
+//           "Books Authored: 1.",
+//           "Patent: 1 granted.",
+//           "Awards: 2 recognitions.",
+//           "Memberships: Member of 2 professional bodies.",
+//           "Workshops/Conferences/Seminars Organized: 2.",
+//           "Workshops/Conferences/Seminars Attended: 25.",
+//           "Invited Talks: 2 sessions.",
+//           "Date of Birth: 01-08-1995.",
+//         ],
+//       },
+//       {
+//         name: "Mrs. P. Aruna",
+//         designation: "Assistant Professor(Ad-hoc)",
+//         email: "aruna.pharmacy@aknu.edu.in",
+//         img: aruna,
+//         profileLink: null,
+//         qualifications: [
+//           { label: "M. Pharmacy", value: "Pharmaceutical Sciences" },
+//           { label: "Ph.D.", value: "Pursuing" },
+//         ],
+//         experience:
+//           "7 years of professional and teaching experience in Pharmaceutical Sciences.",
+//         publications:
+//           "Published 1 international research paper and presented 1 national conference paper. Attended 2 workshops, conferences, and seminars.",
+//         brief: [
+//           "Department: Pharmaceutical Sciences.",
+//           "Designation: Assistant Professor (Ad Hoc).",
+//           "Phone: 99496 62064.",
+//           "Email: aruna.pharmacy@aknu.edu.in.",
+//           "Administrative Experience: 8 months in academic responsibilities.",
+//           "Workshops/Conferences/Seminars Organized: 1.",
+//           "Workshops/Conferences/Seminars Attended: 2.",
+//           "Date of Birth: 05-09-1992.",
+//         ],
+//       },
+//     ],
+//   },
 ];
 
 const kakinadaCompusDepartments = [
